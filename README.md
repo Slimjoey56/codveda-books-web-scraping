@@ -1,80 +1,67 @@
-# Books to Scrape Web Scraper
+# Books to Scrape — Python Web Scraper
 
-## Overview
+A Python web scraping project developed during my Codveda Data Science internship. It collects book information from the educational [Books to Scrape](https://books.toscrape.com/) website and exports structured records for further analysis.
 
-This project is a Python web scraper developed as part of my Codveda Data Science Internship. It extracts book information from the Books to Scrape website using web scraping techniques and stores the data in structured formats for further analysis.
+## Project Goal
+
+Build a repeatable workflow for retrieving paginated book listings and preparing them as tabular data.
 
 ## Features
 
-- Scrapes all 50 pages (1,000 books)
-- Extracts:
-  - Book Title
-  - Price
-  - Rating
-  - Availability
-- Saves data as CSV
-- Saves data as JSON
-- Uses BeautifulSoup for HTML parsing
-- Uses Requests for HTTP requests
-- Uses Pandas for data processing
+- Traverse the website's 50 listing pages.
+- Extract book titles, prices, ratings, and availability.
+- Convert extracted records into structured tabular data.
+- Export records to CSV and JSON.
 
-## Technologies Used
+The project is designed around the website's 1,000-book practice catalogue.
+
+## Technology
 
 - Python
 - Requests
-- BeautifulSoup4
+- BeautifulSoup
 - Pandas
 
-## Project Structure
+## Repository Contents
 
-```
-Books-To-Scrape-Web-Scraper/
-│
-├── data/
-│   ├── books.csv
-│   └── books.json
-│
+```text
+.
+├── main.py
 ├── notebooks/
-│   └── Web_Scraping_Project.ipynb
-│
+├── data/
 ├── requirements.txt
-├── README.md
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
-## Installation
+## Getting Started
+
+**Requirements:** Python 3 and pip.
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Slimjoey56/Completed-Codveda-Task-1---Web-Scraping.git
+cd Completed-Codveda-Task-1---Web-Scraping
+```
+
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Run the Project
+Review `main.py` for the script entry point, or open the notebook in `notebooks/` to follow the interactive workflow.
 
-Open the Jupyter Notebook and execute the cells, or run the Python script if using the script version.
+## Outputs
 
-## Output
+The `data/` directory contains the project's structured output files. Review the script or notebook for the exact file paths and export logic.
 
-The scraper generates:
+## Notes
 
-- `books.csv`
-- `books.json`
-
-containing information for all books on the website.
-
-## Learning Outcomes
-
-This project demonstrates:
-
-- HTTP requests with Requests
-- HTML parsing with BeautifulSoup
-- Data extraction from web pages
-- Data storage using Pandas
-- CSV and JSON export
-- Pagination handling
-- Python loops and dictionaries
+This project uses a site created for web scraping practice. For other websites, follow their access policies and use reasonable request rates.
 
 ## Author
 
-Jehosaphat Brobbey Impiani
-
-Codveda Data Science Internship
+Jehosaphat Brobbey Impiani  
+[GitHub](https://github.com/Slimjoey56)
