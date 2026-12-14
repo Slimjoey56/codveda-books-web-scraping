@@ -31,8 +31,8 @@
 ## Run the scraper
 
 ```bash
-git clone https://github.com/Slimjoey56/Completed-Codveda-Task-1---Web-Scraping.git
-cd Completed-Codveda-Task-1---Web-Scraping
+git clone https://github.com/Slimjoey56/codveda-books-web-scraping.git
+cd codveda-books-web-scraping
 pip install -r requirements.txt
 
 python main.py             # all 50 pages, about 30 seconds
